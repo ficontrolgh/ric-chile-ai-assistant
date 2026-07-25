@@ -5,8 +5,9 @@ Normativos RIC de instalaciones eléctricas de Chile.
 
 Proyecto desarrollado por **FICONTROL LAB** para el Challenge Alura Agente.
 
-> Estado: prototipo funcional validado en Google Colab.
-> GitHub público y despliegue definitivo en OCI pendientes.
+> Estado: prototipo funcional validado en Google Colab y publicado en GitHub.
+> El despliegue definitivo en Oracle Cloud Infrastructure se encuentra pendiente.
+**Repositorio público:** https://github.com/ficontrolgh/ric-chile-ai-assistant
 
 ## Descripción
 
@@ -124,7 +125,7 @@ No encontré información suficiente en los fragmentos recuperados de los RIC.
 
 ## Captura
 
-screenshots/ric_assistant_funcionando.png
+![Captura](screenshots/ric_assistant_funcionando.png)
 
 ## Limitaciones
 
@@ -149,8 +150,8 @@ vigentes publicados por la Superintendencia de Electricidad y Combustibles.
 - [x] Ejemplos de preguntas y respuestas.
 - [x] Arquitectura documentada.
 - [x] Captura funcional.
-- [ ] Repositorio público de GitHub.
-- [ ] Historial de commits.
+- [x] Repositorio público de GitHub.
+- [x] Historial de commits.
 - [ ] Despliegue permanente en OCI.
 - [ ] URL y evidencia del despliegue.
 
